@@ -1,3 +1,4 @@
+Source: https://github.com/benlamonica/homebridge-rasppi-gpio-garagedoor
 # homebridge-rasppi-gpio-garagedoor
 Raspberry Pi GPIO GarageDoor plugin for [HomeBridge](https://github.com/nfarina/homebridge)
 
